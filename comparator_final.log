@@ -1,0 +1,768 @@
+Resolving dependencies
+Building Challenge
+⚠ [18250/18252] Built Challenge (2.3s)
+warning: Challenge.lean:14:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, F12658i13.op_R1, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+✔ [18250/18300] Built F12658i13.Defs (2.9s)
+✔ [18252/18300] Built F12658i13.N_A3 (11s)
+✔ [18254/18300] Built F12658i13.N_B1 (11s)
+⚠ [18256/18300] Built F12658i13.N_C1 (11s)
+warning: F12658i13/N_C1.lean:43:46: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [signedReindex, Matrix.one_apply, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18258/18300] Built F12658i13.N_D1 (12s)
+warning: F12658i13/N_D1.lean:18:57: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pairK, pairJ0, Matrix.one_apply, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D1.lean:21:60: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hab, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [18260/18300] Built F12658i13.N_D2 (12s)
+⚠ [18262/18300] Built F12658i13.N_D4 (13s)
+warning: F12658i13/N_D4.lean:25:10: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pairPartReal, pairPartImag, twoBlockL, twoBlockN]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18264/18300] Built F12658i13.N_D6 (13s)
+warning: F12658i13/N_D6.lean:30:38: This simp argument is unused:
+  map_nsmul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, complexFromParts, Matrix.of_apply, Complex.star_def,
+    Complex.conj_re, Complex.conj_im, Complex.mul_re, Complex.re_sum, Complex.one_re, Matrix.one_apply, Complex.zero_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D6.lean:30:49: This simp argument is unused:
+  Complex.one_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, complexFromParts, Matrix.of_apply, Complex.star_def,
+    Complex.conj_re, Complex.conj_im, Complex.mul_re, Complex.re_sum, map_nsmul, Matrix.one_apply, Complex.zero_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D6.lean:31:6: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, complexFromParts, Matrix.of_apply, Complex.star_def,
+    Complex.conj_re, Complex.conj_im, Complex.mul_re, Complex.re_sum, map_nsmul, Complex.one_re, Complex.zero_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D6.lean:31:24: This simp argument is unused:
+  Complex.zero_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, complexFromParts, Matrix.of_apply, Complex.star_def,
+    Complex.conj_re, Complex.conj_im, Complex.mul_re, Complex.re_sum, map_nsmul, Complex.one_re, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D6.lean:33:33: This simp argument is unused:
+  sub_neg_eq_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_neg, neg_neg, Finset.sum_add_distrib, Finset.sum_neg_distrib, nsmul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D6.lean:33:49: This simp argument is unused:
+  Finset.sum_add_distrib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_neg, neg_neg, sub_neg_eq_add, Finset.sum_neg_distrib, nsmul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D6.lean:33:73: This simp argument is unused:
+  Finset.sum_neg_distrib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_neg, neg_neg, sub_neg_eq_add, Finset.sum_add_distrib, nsmul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D6.lean:37:34: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.natCast_apply, hn'] at hs ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D6.lean:39:39: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.natCast_apply, hab] at hs ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D6.lean:43:38: This simp argument is unused:
+  map_nsmul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, complexFromParts, Matrix.of_apply, Complex.star_def,
+    Complex.conj_re, Complex.conj_im, Complex.mul_im, Complex.im_sum, Complex.one_im, Matrix.one_apply, Complex.zero_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D6.lean:43:49: This simp argument is unused:
+  Complex.one_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, complexFromParts, Matrix.of_apply, Complex.star_def,
+    Complex.conj_re, Complex.conj_im, Complex.mul_im, Complex.im_sum, map_nsmul, Matrix.one_apply, Complex.zero_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D6.lean:44:6: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, complexFromParts, Matrix.of_apply, Complex.star_def,
+    Complex.conj_re, Complex.conj_im, Complex.mul_im, Complex.im_sum, map_nsmul, Complex.one_im, Complex.zero_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D6.lean:44:24: This simp argument is unused:
+  Complex.zero_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, complexFromParts, Matrix.of_apply, Complex.star_def,
+    Complex.conj_re, Complex.conj_im, Complex.mul_im, Complex.im_sum, map_nsmul, Complex.one_im, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [18266/18300] Built F12658i13.N_A1 (14s)
+✔ [18268/18300] Built F12658i13.N_B2 (6.6s)
+⚠ [18270/18300] Built F12658i13.N_D3 (6.4s)
+warning: F12658i13/N_D3.lean:52:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18272/18300] Built F12658i13.N_D5 (6.7s)
+warning: F12658i13/N_D5.lean:47:42: This simp argument is unused:
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.kronecker_apply, Matrix.smul_apply, smul_eq_mul, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.cons_val_one, Matrix.head_cons, Matrix.tail_cons] at hh ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D5.lean:47:64: This simp argument is unused:
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.kronecker_apply, Matrix.smul_apply, smul_eq_mul, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.cons_val_zero, Matrix.head_cons, Matrix.tail_cons] at hh ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D5.lean:48:6: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.kronecker_apply, Matrix.smul_apply, smul_eq_mul, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.tail_cons] at hh ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D5.lean:48:24: This simp argument is unused:
+  Matrix.tail_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.kronecker_apply, Matrix.smul_apply, smul_eq_mul, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.head_cons] at hh ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D5.lean:54:42: This simp argument is unused:
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.kronecker_apply, Matrix.smul_apply, smul_eq_mul, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.cons_val_one, Matrix.head_cons, Matrix.tail_cons] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D5.lean:54:64: This simp argument is unused:
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.kronecker_apply, Matrix.smul_apply, smul_eq_mul, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.cons_val_zero, Matrix.head_cons, Matrix.tail_cons] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D5.lean:55:6: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.kronecker_apply, Matrix.smul_apply, smul_eq_mul, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.tail_cons] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D5.lean:55:24: This simp argument is unused:
+  Matrix.tail_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.kronecker_apply, Matrix.smul_apply, smul_eq_mul, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.head_cons] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_D5.lean:49:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: F12658i13/N_D5.lean:49:35: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18274/18300] Built F12658i13.N_A2 (7.5s)
+✔ [18276/18300] Built F12658i13.N_B4 (5.9s)
+✔ [18278/18300] Built F12658i13.N_A4 (24s)
+⚠ [18280/18300] Built F12658i13.N_B5 (6.5s)
+warning: F12658i13/N_B5.lean:32:135: This simp argument is unused:
+  Fin.cons_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_apply, Fin.sum_univ_four, Matrix.map_apply, Matrix.transpose_apply, M, Matrix.of_apply,
+    Fin.isValue, Fin.cons_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B5.lean:32:150: This simp argument is unused:
+  Fin.cons_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_apply, Fin.sum_univ_four, Matrix.map_apply, Matrix.transpose_apply, M, Matrix.of_apply,
+    Fin.isValue, Fin.cons_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B5.lean:37:47: This simp argument is unused:
+  (reversal_involutive G).2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Matrix.mul_assoc, Matrix.mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B5.lean:37:74: This simp argument is unused:
+  Matrix.mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Matrix.mul_assoc, (reversal_involutive G).2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B5.lean:38:23: This simp argument is unused:
+  ← Matrix.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [kernel_transpose, (kernel_commute _ _).eq]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B5.lean:35:12: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: F12658i13/N_B5.lean:37:12: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18282/18300] Built F12658i13.N_B3 (8.1s)
+warning: F12658i13/N_B3.lean:58:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: F12658i13/N_B3.lean:59:66: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: F12658i13/N_B3.lean:48:51: This simp argument is unused:
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [constructionH, Matrix.comp_apply, Matrix.cons_val_one, Matrix.cons_val_fin_one, Matrix.head_cons,
+    Matrix.tail_cons, Matrix.neg_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B3.lean:48:73: This simp argument is unused:
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [constructionH, Matrix.comp_apply, Matrix.cons_val_zero, Matrix.cons_val_fin_one, Matrix.head_cons,
+    Matrix.tail_cons, Matrix.neg_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B3.lean:49:8: This simp argument is unused:
+  Matrix.cons_val_fin_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [constructionH, Matrix.comp_apply, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.head_cons,
+    Matrix.tail_cons, Matrix.neg_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B3.lean:49:33: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [constructionH, Matrix.comp_apply, Matrix.cons_val_zero, Matrix.cons_val_one,
+    Matrix.cons_val_fin_one, Matrix.tail_cons, Matrix.neg_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B3.lean:49:51: This simp argument is unused:
+  Matrix.tail_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [constructionH, Matrix.comp_apply, Matrix.cons_val_zero, Matrix.cons_val_one,
+    Matrix.cons_val_fin_one, Matrix.head_cons, Matrix.neg_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B3.lean:49:69: This simp argument is unused:
+  Matrix.neg_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [constructionH, Matrix.comp_apply, Matrix.cons_val_zero, Matrix.cons_val_one,
+    Matrix.cons_val_fin_one, Matrix.head_cons, Matrix.tail_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B3.lean:58:6: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.transpose_apply, Matrix.smul_apply, Matrix.one_apply, smul_eq_mul,
+    mul_one] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B3.lean:58:31: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.transpose_apply, Matrix.smul_apply, Matrix.one_apply, if_pos rfl,
+    smul_eq_mul] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B3.lean:59:66: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [constructionS, Matrix.sub_apply, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18284/18300] Built F12658i13.N_A5 (3.0s)
+warning: F12658i13/N_A5.lean:38:28: This simp argument is unused:
+  realKernel7
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [correlation, Int.cast_sum, Int.cast_mul] at h'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18286/18300] Built F12658i13.N_C2 (30s)
+warning: F12658i13/N_C2.lean:28:6: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [pairedMatrix, signedReindex, pairSign, pairedCoordinates, negateSecondCoordinate, constructionJ,
+    reversal, pairK, pairJ0, Matrix.comp_apply, finProdFinEquiv, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [18288/18300] Built F12658i13.N_B6 (4.0s)
+⚠ [18290/18300] Built F12658i13.N_B7 (6.6s)
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: F12658i13/N_B7.lean:79:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: F12658i13/N_B7.lean:79:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+info: F12658i13/N_B7.lean:94:18: Try this:
+  [apply] abel_nf
+info: F12658i13/N_B7.lean:94:18: Try this:
+  [apply] abel_nf
+info: F12658i13/N_B7.lean:94:18: Try this:
+  [apply] abel_nf
+info: F12658i13/N_B7.lean:94:18: Try this:
+  [apply] abel_nf
+info: F12658i13/N_B7.lean:94:18: Try this:
+  [apply] abel_nf
+info: F12658i13/N_B7.lean:94:18: Try this:
+  [apply] abel_nf
+warning: F12658i13/N_B7.lean:78:26: This simp argument is unused:
+  Matrix.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.neg_apply, Matrix.add_apply, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.cons_val_zero, Matrix.cons_val_succ, Matrix.cons_val_zero', Matrix.cons_val_succ',
+    Matrix.of_apply, if_true, if_false, zero_mul, mul_zero, add_zero, zero_add, sub_zero, zero_sub, one_mul, mul_one,
+    neg_mul, mul_neg, neg_neg, ← Matrix.mul_assoc, hr, hc', hd', hb', hct, hdt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:79:34: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.neg_apply, Matrix.add_apply, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.smul_apply, Matrix.cons_val_zero, Matrix.cons_val_succ, Matrix.cons_val_zero',
+    Matrix.cons_val_succ', Matrix.of_apply, if_true, zero_mul, mul_zero, add_zero, zero_add, sub_zero, zero_sub,
+    one_mul, mul_one, neg_mul, mul_neg, neg_neg, ← Matrix.mul_assoc, hr, hc', hd', hb', hct, hdt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:80:28: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.neg_apply, Matrix.add_apply, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.smul_apply, Matrix.cons_val_zero, Matrix.cons_val_succ, Matrix.cons_val_zero',
+    Matrix.cons_val_succ', Matrix.of_apply, if_true, if_false, zero_mul, mul_zero, add_zero, zero_add, zero_sub,
+    one_mul, mul_one, neg_mul, mul_neg, neg_neg, ← Matrix.mul_assoc, hr, hc', hd', hb', hct, hdt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:80:38: This simp argument is unused:
+  zero_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.neg_apply, Matrix.add_apply, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.smul_apply, Matrix.cons_val_zero, Matrix.cons_val_succ, Matrix.cons_val_zero',
+    Matrix.cons_val_succ', Matrix.of_apply, if_true, if_false, zero_mul, mul_zero, add_zero, zero_add, sub_zero,
+    one_mul, mul_one, neg_mul, mul_neg, neg_neg, ← Matrix.mul_assoc, hr, hc', hd', hb', hct, hdt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:80:48: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.neg_apply, Matrix.add_apply, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.smul_apply, Matrix.cons_val_zero, Matrix.cons_val_succ, Matrix.cons_val_zero',
+    Matrix.cons_val_succ', Matrix.of_apply, if_true, if_false, zero_mul, mul_zero, add_zero, zero_add, sub_zero,
+    zero_sub, mul_one, neg_mul, mul_neg, neg_neg, ← Matrix.mul_assoc, hr, hc', hd', hb', hct, hdt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:80:57: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.neg_apply, Matrix.add_apply, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.smul_apply, Matrix.cons_val_zero, Matrix.cons_val_succ, Matrix.cons_val_zero',
+    Matrix.cons_val_succ', Matrix.of_apply, if_true, if_false, zero_mul, mul_zero, add_zero, zero_add, sub_zero,
+    zero_sub, one_mul, neg_mul, mul_neg, neg_neg, ← Matrix.mul_assoc, hr, hc', hd', hb', hct, hdt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:81:8: This simp argument is unused:
+  neg_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.neg_apply, Matrix.add_apply, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.smul_apply, Matrix.cons_val_zero, Matrix.cons_val_succ, Matrix.cons_val_zero',
+    Matrix.cons_val_succ', Matrix.of_apply, if_true, if_false, zero_mul, mul_zero, add_zero, zero_add, sub_zero,
+    zero_sub, one_mul, mul_one, neg_mul, mul_neg, ← Matrix.mul_assoc, hr, hc', hd', hb', hct, hdt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:81:17: This simp argument is unused:
+  ← Matrix.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.neg_apply, Matrix.add_apply, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.smul_apply, Matrix.cons_val_zero, Matrix.cons_val_succ, Matrix.cons_val_zero',
+    Matrix.cons_val_succ', Matrix.of_apply, if_true, if_false, zero_mul, mul_zero, add_zero, zero_add, sub_zero,
+    zero_sub, one_mul, mul_one, neg_mul, mul_neg, neg_neg, hr, hc', hd', hb', hct, hdt]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:81:37: This simp argument is unused:
+  hr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.neg_apply, Matrix.add_apply, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.smul_apply, Matrix.cons_val_zero, Matrix.cons_val_succ, Matrix.cons_val_zero',
+    Matrix.cons_val_succ', Matrix.of_apply, if_true, if_false, zero_mul, mul_zero, add_zero, zero_add, sub_zero,
+    zero_sub, one_mul, mul_one, neg_mul, mul_neg, neg_neg, ← Matrix.mul_assoc, hc', hd', hb', hct, hdt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:81:41: This simp argument is unused:
+  hc'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.neg_apply, Matrix.add_apply, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.smul_apply, Matrix.cons_val_zero, Matrix.cons_val_succ, Matrix.cons_val_zero',
+    Matrix.cons_val_succ', Matrix.of_apply, if_true, if_false, zero_mul, mul_zero, add_zero, zero_add, sub_zero,
+    zero_sub, one_mul, mul_one, neg_mul, mul_neg, neg_neg, ← Matrix.mul_assoc, hr, hd', hb', hct, hdt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:81:46: This simp argument is unused:
+  hd'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.neg_apply, Matrix.add_apply, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.smul_apply, Matrix.cons_val_zero, Matrix.cons_val_succ, Matrix.cons_val_zero',
+    Matrix.cons_val_succ', Matrix.of_apply, if_true, if_false, zero_mul, mul_zero, add_zero, zero_add, sub_zero,
+    zero_sub, one_mul, mul_one, neg_mul, mul_neg, neg_neg, ← Matrix.mul_assoc, hr, hc', hb', hct, hdt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:81:51: This simp argument is unused:
+  hb'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.neg_apply, Matrix.add_apply, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.smul_apply, Matrix.cons_val_zero, Matrix.cons_val_succ, Matrix.cons_val_zero',
+    Matrix.cons_val_succ', Matrix.of_apply, if_true, if_false, zero_mul, mul_zero, add_zero, zero_add, sub_zero,
+    zero_sub, one_mul, mul_one, neg_mul, mul_neg, neg_neg, ← Matrix.mul_assoc, hr, hc', hd', hct, hdt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:81:56: This simp argument is unused:
+  hct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.neg_apply, Matrix.add_apply, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.smul_apply, Matrix.cons_val_zero, Matrix.cons_val_succ, Matrix.cons_val_zero',
+    Matrix.cons_val_succ', Matrix.of_apply, if_true, if_false, zero_mul, mul_zero, add_zero, zero_add, sub_zero,
+    zero_sub, one_mul, mul_one, neg_mul, mul_neg, neg_neg, ← Matrix.mul_assoc, hr, hc', hd', hb', hdt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:81:61: This simp argument is unused:
+  hdt
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.neg_apply, Matrix.add_apply, Matrix.sub_apply,
+    Matrix.one_apply, Matrix.smul_apply, Matrix.cons_val_zero, Matrix.cons_val_succ, Matrix.cons_val_zero',
+    Matrix.cons_val_succ', Matrix.of_apply, if_true, if_false, zero_mul, mul_zero, add_zero, zero_add, sub_zero,
+    zero_sub, one_mul, mul_one, neg_mul, mul_neg, neg_neg, ← Matrix.mul_assoc, hr, hc', hd', hb', hct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:83:67: This simp argument is unused:
+  neg_one_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_assoc, hr, Matrix.mul_one, Matrix.neg_mul, Matrix.mul_neg, neg_neg, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:84:6: This simp argument is unused:
+  Matrix.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_assoc, hr, Matrix.mul_one, neg_one_smul, Matrix.mul_neg, neg_neg, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:84:22: This simp argument is unused:
+  Matrix.mul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_assoc, hr, Matrix.mul_one, neg_one_smul, Matrix.neg_mul, neg_neg, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:84:38: This simp argument is unused:
+  neg_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_assoc, hr, Matrix.mul_one, neg_one_smul, Matrix.neg_mul, Matrix.mul_neg, add_zero,
+    zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:84:47: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_assoc, hr, Matrix.mul_one, neg_one_smul, Matrix.neg_mul, Matrix.mul_neg, neg_neg,
+    zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:84:57: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_assoc, hr, Matrix.mul_one, neg_one_smul, Matrix.neg_mul, Matrix.mul_neg, neg_neg,
+    add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:95:63: This simp argument is unused:
+  Nat.ofNat_pos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [neg_smul, one_smul, ← sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: F12658i13/N_B7.lean:92:40: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: F12658i13/N_B7.lean:100:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: F12658i13/N_B7.lean:101:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: F12658i13/N_B7.lean:90:18: Unused tactic linter: `simp only [neg_add_rev, neg_neg, add_zero, zero_add]` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: F12658i13/N_B7.lean:92:40: Unused tactic linter: `simp [two_smul]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: F12658i13/N_B7.lean:94:14: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: F12658i13/N_B7.lean:99:14: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: F12658i13/N_B7.lean:100:4: Unused tactic linter: there are no goals left for `all_goals
+  try { change -B + -B.transpose = -(1 + 1); rw [← neg_add, hB, two_smul]
+  }`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: F12658i13/N_B7.lean:101:4: Unused tactic linter: there are no goals left for `all_goals
+  try { change -B.transpose + -B = -(1 + 1); rw [add_comm, ← neg_add, hB, two_smul]
+  }`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18292/18300] Built F12658i13.N_C3 (3.1s)
+✔ [18294/18300] Built F12658i13.Final (2.3s)
+✔ [18296/18300] Built F12658i13 (2.2s)
+⚠ [18298/18300] Built Solution (2.2s)
+warning: Solution.lean:10:22: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Solution.lean:10:18: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Solution.lean:10:22: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (18300 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, F12658i13.op_R1, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl _private.F12658i13.N_A4.0.F12658i13.total_correlation7._proof_1_1: lean4lean took 7062
+checked 14140 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: accepted 14139 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: accepted 14139 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+WARNING: Sandbox disabled, this run is not trustworthy.
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)

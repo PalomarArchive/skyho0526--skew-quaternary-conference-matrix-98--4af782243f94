@@ -1,0 +1,114 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml v0.4
+version: "v0.4"
+
+project:
+  name: "A skew-symmetric quaternary conference matrix of order 98"
+  description: >-
+    A complex matrix U of order 98 exists with zero diagonal, entries in {1, -1, i, -i}
+    off the diagonal, U^T = -U, and UU* = 97 I_98, where U* is the conjugate transpose.
+    Four sign matrices indexed by the additive group F_7 x F_7 give a real block
+    matrix of order 196. A signed reindexing pairs its coordinates, and a two-by-two
+    block formula gives the real and imaginary parts of U.
+  authors:
+    - "Ho Kim"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Ho Kim"
+
+classification:
+  arxiv: ['math.CO']
+  msc2020: ['05B20', '15B34']
+
+sources:
+  - title: "A skew-symmetric quaternary conference matrix of order 98"
+    authors:
+      - "Ho Kim"
+    contributors:
+      - name: "gpt-6.2-sol (OpenAI language model family)"
+        role: "generated the natural-language proof, reviews, and Lean proof design"
+      - name: "gpt-6.1-terra (OpenAI language model agent)"
+        role: "passed all 21 Lean proof nodes"
+    id: "urn:lean:F12658i13.op_R1"
+    type: "original-proof"
+    location: "the Lean development described in the README"
+    relationship: other
+    license: "Apache-2.0"
+    author_endorsement: "n/a"
+    note: >-
+      LLM agents generated the proof. Limited searches of the web, arXiv, and GitHub
+      during initial screening found no earlier proof.
+  - title: "Skew and symmetric Hadamard matrices"
+    authors:
+      - "Dragomir Ž. Đoković"
+      - "Ilias S. Kotsireas"
+      - "Kishan Kumar"
+      - "Pádraig Ó Catháin"
+      - "Jennifer Seberry"
+    id: "https://arxiv.org/abs/2612.12658"
+    type: "paper"
+    location: "the skew-symmetric quaternary conference matrices row of the table Ingredients of the constructions"
+    relationship: other
+    author_endorsement: "not-contacted"
+    note: >-
+      The preprint, posted 2026-12-08, lists 98 as the smallest open order for
+      skew-symmetric quaternary conference matrices. The Lean theorem proves existence
+      at that order.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    The order-98 existence question is answered affirmatively. The witness satisfies all
+    four conditions in the statement.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["gpt-6.2-sol", "gpt-6.1-terra"]
+      framework: "LLM proof and formalization pipeline orchestrated by Claude Code"
+      tool_setup: >-
+        The gpt-6.2-sol model family produced the natural-language proof, reviews, and
+        proof design. The natural-language proof derives the Gram sum using additive
+        characters. Lean checks the same identity by finite integer autocorrelation with
+        decide +kernel. The gpt-6.1-terra model passed all 21 Lean nodes.
+      prompting_notes: "n/a"
+  notes: >-
+    LLM agents generated the natural-language proof and Lean development. The proof text
+    is marked COMPLETE. No human has reviewed either proof.
+
+fidelity:
+  divergences: >-
+    Fidelity verdict FAITHFUL with high confidence. Lean indexes both axes by Fin 98,
+    which corresponds bijectively to indices 1 through 98. Ordinary transpose expresses
+    skew-symmetry, and conjugate transpose appears in the Gram identity. The scalar
+    (98 - 1 : Nat) gives exactly 97. The existence theorem gives the affirmative answer
+    to the source question.
+
+review:
+  status: "agent-reviewed (natural-language proof) with no human review"
+  reviewers:
+    - "LLM referee 1 (gpt-6.2-sol family), natural-language proof only"
+    - "LLM referee 2 (gpt-6.2-sol family), natural-language proof only"
+  notes: >-
+    The natural-language proof passed both same-family referee reviews and a claim audit.
+    The probe passed its gate with verdict SUSPECT, zero pieces of evidence of defects,
+    and one untested category. The probes did not settle the truth of the affirmative
+    order-98 statement. Fidelity was FAITHFUL with high confidence. Comparator reported OK
+    with lake comparator --paranoid --inadvisably-no-sandbox on Lean 4.36.0 with sandboxing
+    disabled. The assembly check reported OK for 38 declarations. The 1,177-line Lean
+    development has no sorry and uses only propext, Classical.choice, and Quot.sound.
+
+alignment:
+  namespace: "F12658i13"
+  statements:
+    - source: "Skew and symmetric Hadamard matrices, arXiv:2612.12658, order 98"
+      lean: "F12658i13.op_R1"
+      module: "Solution"
+      status: "adapted"
+      note: "The order-98 existence question is formalized as its affirmative answer."
+
+acknowledgements: "Mathlib and the authors of the source paper for the setup and existence question."
